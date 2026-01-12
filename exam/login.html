@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Телятникова Елизавета</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <a href="index.html" class="btn-secondary">На главную</a>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-md mx-auto glass p-12 rounded-3xl">
+                <h1 class="text-4xl font-bold mb-8 text-center">Вход</h1>
+                
+                <form id="loginForm" class="space-y-6">
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">Email *</label>
+                        <input type="email" id="loginEmail" name="email" class="form-input" required>
+                        <span class="error-message" id="loginEmailError">Пожалуйста, введите email</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">Пароль *</label>
+                        <input type="password" id="loginPassword" name="password" class="form-input" required>
+                        <span class="error-message" id="loginPasswordError">Пожалуйста, введите пароль</span>
+                    </div>
+
+                    <button type="submit" class="btn-primary w-full">Войти</button>
+                </form>
+
+                <div class="mt-6 text-center">
+                    <p class="text-muted-foreground">Нет аккаунта? <a href="register.html" class="text-accent hover:underline">Зарегистрироваться</a></p>
+                </div>
+
+                <div id="loginError" class="mt-6 p-4 bg-accent/20 border border-accent rounded-2xl text-center hidden">
+                    <p class="text-sm">Неверный email или пароль</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

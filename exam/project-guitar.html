@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт с 3D моделями - Телятникова Елизавета</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <ul class="nav-menu flex gap-8 items-center">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="index.html#about" class="nav-link">О себе</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Цены</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li id="authButtons">
+                    <a href="login.html" class="btn-primary">Вход</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Project Detail -->
+    <section class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <a href="projects.html" class="inline-flex items-center gap-2 mb-8 text-accent hover:underline">
+                ← Назад к проектам
+            </a>
+            
+            <div class="max-w-4xl mx-auto">
+                <!-- Изменили название проекта -->
+                <h1 class="text-5xl font-bold mb-6 text-balance">Сайт с 3D моделями</h1>
+                
+                <!-- Добавили HTML/CSS в теги -->
+                <div class="flex gap-3 mb-8">
+                    <span class="skill-tag">Blender</span>
+                    <span class="skill-tag">HTML/CSS</span>
+                </div>
+
+                <div class="glass p-8 rounded-3xl mb-8">
+                    <!-- Fixed image path -->
+                    <img src="images/guitar.jpg" alt="3D модель гитары" class="w-full rounded-2xl mb-6">
+                </div>
+
+                <div class="glass p-12 rounded-3xl">
+                    <h2 class="text-3xl font-bold mb-6">О проекте</h2>
+                    <div class="space-y-4 text-lg leading-relaxed">
+                        <!-- Обновили описание проекта -->
+                        <p>Интерактивный веб-сайт с галереей высокодетализированных 3D-моделей музыкальных инструментов. Проект демонстрирует сочетание навыков 3D-моделирования в Blender и веб-разработки на HTML/CSS.</p>
+                        
+                        <p>Центральным элементом галереи является детальная модель электрогитары Yamaha Pacifica 311H с реалистичными текстурами, включая автографы известных музыкантов. Модель выполнена с высокой степенью детализации, включая все механические части инструмента.</p>
+                        
+                        <h3 class="text-2xl font-bold mt-8 mb-4 text-accent">Технические особенности</h3>
+                        <ul class="space-y-2 list-disc list-inside">
+                            <li>Высокодетализированное 3D-моделирование в Blender</li>
+                            <li>Реалистичное текстурирование и материалы</li>
+                            <li>PBR-рендеринг для фотореалистичности</li>
+                            <li>Адаптивная верстка на HTML/CSS</li>
+                            <li>Интерактивная галерея на чистом JavaScript</li>
+                        </ul>
+
+                        <h3 class="text-2xl font-bold mt-8 mb-4 text-accent">Результат</h3>
+                        <p>Создан полноценный интерактивный сайт-галерея с возможностью детального просмотра 3D-моделей музыкальных инструментов. Проект демонстрирует навыки работы с 3D-графикой и современными веб-технологиями.</p>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="contacts.html" class="btn-primary">Заказать 3D-моделирование</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass mt-20 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-muted-foreground">&copy; 2026 Телятникова Елизавета. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

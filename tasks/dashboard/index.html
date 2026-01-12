@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная панель управления</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <h1>Панель управления</h1>
+        <div class="controls">
+            <button data-widget="todo">+ ToDo</button>
+            <button data-widget="quote">+ Цитата</button>
+            <button data-widget="weather">+ Погода</button>
+            <button data-widget="news">+ Новости</button>
+            <button data-widget="clock">+ Часы</button>
+            <button data-widget="fact">+ Факт</button>
+            <button id="back-to-menu" style="margin-left: auto; background: #4A90E2;">← Назад в меню</button>
+        </div>
+    </header>
+    <main id="dashboard"></main>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

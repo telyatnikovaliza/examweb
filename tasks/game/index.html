@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кристальный Прыжок</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="back-to-menu" onclick="window.location.href='../../menu-index.html'">← Назад в меню</button>
+    
+    <div id="menu" class="screen">
+      <h1>Кристальный Прыжок</h1>
+      <p class="description">
+        Собирайте кристаллы, избегайте врагов!<br />
+        Используйте WASD или стрелки для движения.<br />
+        Кликайте мышкой для стрельбы.<br />
+        ESC - пауза, R - рестарт
+      </p>
+      <button id="startBtn" class="btn">Начать игру</button>
+    </div>
+
+    <div id="pauseScreen" class="screen hidden">
+      <h1>ПАУЗА</h1>
+      <button id="resumeBtn" class="btn">Продолжить</button>
+      <button id="pauseRestartBtn" class="btn secondary">Рестарт</button>
+    </div>
+
+    <div id="gameOver" class="screen hidden">
+      <h1>Игра окончена</h1>
+      <p id="finalScore"></p>
+      <button id="restartBtn" class="btn">Попробовать снова</button>
+    </div>
+
+    <div id="victory" class="screen hidden">
+      <h1>Победа!</h1>
+      <p id="victoryScore"></p>
+      <button id="playAgainBtn" class="btn">Играть снова</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-item">
+        <span>Уровень:</span>
+        <span id="levelDisplay">1</span>
+      </div>
+      <div class="hud-item">
+        <span>Кристаллы:</span>
+        <span id="crystalCount">0</span>
+      </div>
+      <div class="hud-item">
+        <span>Жизни:</span>
+        <div id="hearts"></div>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

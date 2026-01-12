@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Телятникова Елизавета - Портфолио</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header - КОМПАКТНЫЙ -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <ul class="nav-menu flex gap-8 items-center">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="#about" class="nav-link">Обо мне</a></li>
+                <li><a href="#pricing" class="nav-link">Цены</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li id="authButtons">
+                    <a href="login.html" class="btn-primary">Вход</a>
+                </li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container mx-auto px-6">
+            <div class="hero-content grid md:grid-cols-2 gap-12 items-center">
+                <div class="hero-text">
+                    <h1 class="text-6xl font-bold mb-6 text-balance">Привет! Я Елизавета Телятникова</h1>
+                    <p class="text-xl mb-8 text-pretty leading-relaxed text-muted-foreground">Студент 4 курса СПБГУПТД. Создаю современные веб-сайты, разрабатываю брендинг и работаю с 3D-моделированием. Превращаю идеи в визуальные решения.</p>
+                    <div class="flex gap-4">
+                        <a href="projects.html" class="btn-primary">Мои проекты</a>
+                        <a href="contacts.html" class="btn-secondary">Связаться</a>
+                    </div>
+                </div>
+                <div class="hero-image glass p-8 rounded-3xl">
+                    <img src="images/profile.jpeg" alt="Елизавета Телятникова" class="rounded-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section - РАСШИРЕННЫЙ -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold mb-12 text-center">Обо мне</h2>
+            <div class="glass p-12 rounded-3xl max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <p class="text-xl leading-relaxed text-center mb-6">
+                        Я студентка 4 курса Санкт-Петербургского государственного университета промышленных технологий и дизайна, увлеченная созданием визуальных решений, которые вдохновляют и работают.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-accent">Образование и опыт</h3>
+                        <p class="mb-4 leading-relaxed">
+                            На протяжении обучения я осваивала различные направления дизайна — от классического графического до современного веб-дизайна и 3D-моделирования. Мой подход сочетает академические знания с практическими навыками работы в индустрии.
+                        </p>
+                        <p class="leading-relaxed text-muted-foreground">
+                            Работаю над реальными проектами, создавая фирменные стили для городов, разрабатывая интерактивные веб-сайты и мобильные приложения.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-accent">Моя философия</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Верю, что хороший дизайн — это не только красота, но и функциональность. Каждый проект для меня — возможность решить задачу клиента через визуальные средства, создать что-то уникальное и запоминающееся.
+                        </p>
+                        <p class="leading-relaxed text-muted-foreground">
+                            Постоянно развиваюсь, изучаю новые технологии и инструменты, чтобы предлагать современные и эффективные решения.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold mb-4 text-accent text-center">Технические навыки</h3>
+                    <div class="flex flex-wrap gap-3 justify-center">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Adobe Illustrator</span>
+                        <span class="skill-tag">Adobe Photoshop</span>
+                        <span class="skill-tag">Blender 3D</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Брендинг</span>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <p class="text-lg leading-relaxed text-muted-foreground">
+                        Открыта к новым проектам и сотрудничеству. Если вам нужен креативный подход и профессиональное исполнение — я готова помочь воплотить ваши идеи в жизнь.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Preview -->
+    <section class="projects-preview py-20">
+        <div class="container mx-auto px-6">
+            <div class="section-header">
+                <h2 class="text-4xl font-bold">Избранные проекты</h2>
+                <a href="projects.html" class="view-all-link">Смотреть все →</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <article class="project-card glass">
+                    <a href="project-irkutsk.html">
+                        <img src="images/irkutsk.png" alt="Брендинг города Иркутск">
+                        <div class="project-content">
+                            <h3>Брендинг города Иркутск</h3>
+                            <p>Разработка фирменного стиля и визуальной айдентики</p>
+                            <div class="project-tags">
+                                <span class="project-tag">AI</span>
+                                <span class="project-tag">Photoshop</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card glass">
+                    <a href="project-guitar.html">
+                        <img src="images/guitar.jpg" alt="Сайт с 3D моделями">
+                        <div class="project-content">
+                            <h3>Сайт с 3D моделями</h3>
+                            <p>Интерактивная галерея музыкальных инструментов</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Blender</span>
+                                <span class="project-tag">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card glass">
+                    <a href="project-health-app.html">
+                        <img src="images/health-app.png" alt="Мобильное приложение для здоровья">
+                        <div class="project-content">
+                            <h3>Приложение для контроля здоровья</h3>
+                            <p>UI/UX дизайн мобильного приложения</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Figma</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section - ПЕРЕДЕЛАЛИ полностью -->
+    <section id="pricing" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-4 text-center">Цены</h2>
+            <p class="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">Прозрачные и честные цены на профессиональные услуги дизайна</p>
+            
+            <!-- Переделали карточки цен - аккуратно и динамично -->
+            <div class="pricing-grid">
+                <!-- Pricing Card 1 -->
+                <div class="pricing-card glass">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Веб-дизайн</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">от 25 000</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> Дизайн лендинга</li>
+                        <li><span class="check-icon">✓</span> Адаптивная верстка</li>
+                        <li><span class="check-icon">✓</span> До 5 экранов</li>
+                        <li><span class="check-icon">✓</span> Исходные файлы</li>
+                    </ul>
+                    <a href="contacts.html" class="pricing-btn btn-secondary">Заказать</a>
+                </div>
+
+                <!-- Pricing Card 2 - Популярный -->
+                <div class="pricing-card pricing-featured glass">
+                    <div class="pricing-badge">Популярно</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Брендинг</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">от 40 000</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> Разработка логотипа</li>
+                        <li><span class="check-icon">✓</span> Фирменный стиль</li>
+                        <li><span class="check-icon">✓</span> Брендбук</li>
+                        <li><span class="check-icon">✓</span> Гайдлайны</li>
+                        <li><span class="check-icon">✓</span> Все исходники</li>
+                    </ul>
+                    <a href="contacts.html" class="pricing-btn btn-primary">Заказать</a>
+                </div>
+
+                <!-- Pricing Card 3 -->
+                <div class="pricing-card glass">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">3D-моделирование</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">от 15 000</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check-icon">✓</span> 3D-модели объектов</li>
+                        <li><span class="check-icon">✓</span> Текстурирование</li>
+                        <li><span class="check-icon">✓</span> Рендеринг</li>
+                        <li><span class="check-icon">✓</span> Исходники Blender</li>
+                    </ul>
+                    <a href="contacts.html" class="pricing-btn btn-secondary">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Preview -->
+    <section class="contacts-preview py-20">
+        <div class="container mx-auto px-6">
+            <div class="section-header">
+                <h2 class="text-4xl font-bold">Контакты</h2>
+                <a href="contacts.html" class="view-all-link">Полная информация →</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="contact-card glass">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <div class="font-semibold mb-1">Email</div>
+                        <a href="mailto:telyutnikovaliza@gmail.com" class="text-accent hover:underline">telyutnikovaliza@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-card glass">
+                    <div class="contact-icon">📱</div>
+                    <div>
+                        <div class="font-semibold mb-1">Телефон</div>
+                        <a href="tel:+79046311264" class="text-accent hover:underline">+7 (904) 631-12-64</a>
+                    </div>
+                </div>
+                
+                <div class="contact-card glass">
+                    <div class="contact-icon">💬</div>
+                    <div>
+                        <div class="font-semibold mb-1">Telegram</div>
+                        <a href="https://t.me/liziktl" target="_blank" class="text-accent hover:underline">@liziktl</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass mt-20 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-muted-foreground">&copy; 2026 Телятникова Елизавета. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

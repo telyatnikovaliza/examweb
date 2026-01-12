@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Телятникова Елизавета</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <ul class="nav-menu flex gap-8 items-center">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="index.html#about" class="nav-link">Обо мне</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Цены</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li id="authButtons">
+                    <a href="login.html" class="btn-primary">Вход</a>
+                </li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Contact Section - ИСПРАВЛЕНО: правильные отступы от хедера -->
+    <section class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl font-bold mb-4 text-balance">Свяжитесь со мной</h1>
+            <p class="text-xl mb-12 text-muted-foreground max-w-2xl">Готова обсудить ваш проект и помочь воплотить идеи в жизнь</p>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <div class="glass p-8 rounded-3xl">
+                        <h3 class="text-2xl font-bold mb-6">Контактная информация</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: rgba(74, 144, 226, 0.15);">
+                                    <span class="text-2xl">📧</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold mb-1">Email</div>
+                                    <a href="mailto:telyutnikovaliza@gmail.com" class="text-accent hover:underline">telyutnikovaliza@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: rgba(74, 144, 226, 0.15);">
+                                    <span class="text-2xl">📱</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold mb-1">Телефон</div>
+                                    <a href="tel:+79046311264" class="text-accent hover:underline">+7 (904) 631-12-64</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: rgba(74, 144, 226, 0.15);">
+                                    <span class="text-2xl">💬</span>
+                                </div>
+                                <div>
+                                    <div class="font-semibold mb-1">Telegram</div>
+                                    <a href="https://t.me/liziktl" target="_blank" class="text-accent hover:underline">@liziktl</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass p-8 rounded-3xl">
+                        <h3 class="text-2xl font-bold mb-4">Время работы</h3>
+                        <p class="text-muted-foreground">Пн-Пт: 10:00 - 19:00<br>Сб-Вс: По договоренности</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-6">Форма заявки</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Ваше имя *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                            <span class="error-message" id="nameError">Пожалуйста, введите ваше имя</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <span class="error-message" id="emailError">Пожалуйста, введите корректный email</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" class="form-label">Тип услуги *</label>
+                            <select id="service" name="service" class="form-input" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="web-design">Веб-дизайн</option>
+                                <option value="branding">Брендинг</option>
+                                <option value="3d">3D-моделирование</option>
+                                <option value="ui-ux">UI/UX дизайн</option>
+                                <option value="other">Другое</option>
+                            </select>
+                            <span class="error-message" id="serviceError">Пожалуйста, выберите тип услуги</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Сообщение *</label>
+                            <textarea id="message" name="message" class="form-textarea" required></textarea>
+                            <span class="error-message" id="messageError">Пожалуйста, введите сообщение</span>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full">Отправить заявку</button>
+                    </form>
+                    
+                    <div id="successMessage" class="mt-6 p-4 border rounded-2xl text-center hidden" style="background: rgba(74, 144, 226, 0.1); border-color: var(--accent-blue);">
+                        <p class="font-semibold">Спасибо за вашу заявку!</p>
+                        <p class="text-sm mt-2">Я свяжусь с вами в ближайшее время.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass mt-20 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-muted-foreground">&copy; 2026 Телятникова Елизавета. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

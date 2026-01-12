@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Телятникова Елизавета</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <ul class="nav-menu flex gap-8 items-center">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="projects.html" class="nav-link">Проекты</a></li>
+                <li><a href="index.html#about" class="nav-link">Обо мне</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Цены</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li id="authButtons">
+                    <a href="login.html" class="btn-primary">Вход</a>
+                </li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl font-bold mb-4 text-balance">Мои проекты</h1>
+            <p class="text-xl mb-12 text-muted-foreground max-w-2xl">Подборка моих работ по веб-дизайну, брендингу и 3D-моделированию</p>
+            
+            <!-- Filters -->
+            <div class="flex flex-wrap gap-3 mb-12" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="html/css">HTML/CSS</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                <button class="filter-btn" data-filter="figma">Figma</button>
+                <button class="filter-btn" data-filter="blender">Blender</button>
+                <button class="filter-btn" data-filter="illustrator">Illustrator</button>
+                <button class="filter-btn" data-filter="ps">Photoshop</button>
+            </div>
+
+            <!-- Projects Grid - 3 в ряд, текст ВНИЗУ -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid">
+                <!-- Project 1: Брендинг Иркутска -->
+                <article class="project-card glass" data-tags="illustrator,ps">
+                    <a href="project-irkutsk.html">
+                        <img src="images/irkutsk.png" alt="Брендинг города Иркутск">
+                        <div class="project-content">
+                            <h3>Брендинг города Иркутск</h3>
+                            <p>Разработка фирменного стиля и визуальной айдентики</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Illustrator</span>
+                                <span class="project-tag">Photoshop</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 2: 3D Гитара -->
+                <article class="project-card glass" data-tags="blender,html/css">
+                    <a href="project-guitar.html">
+                        <img src="images/guitar.jpg" alt="Сайт с 3D моделями">
+                        <div class="project-content">
+                            <h3>Сайт с 3D моделями</h3>
+                            <p>Интерактивная галерея музыкальных инструментов</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Blender</span>
+                                <span class="project-tag">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 3: Приложение для здоровья -->
+                <article class="project-card glass" data-tags="figma">
+                    <a href="project-health-app.html">
+                        <img src="images/health-app.png" alt="Мобильное приложение для здоровья">
+                        <div class="project-content">
+                            <h3>Приложение для контроля здоровья</h3>
+                            <p>UI/UX дизайн мобильного приложения</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Figma</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 4: Именная визитка -->
+                <article class="project-card glass" data-tags="illustrator">
+                    <a href="project-business-card.html">
+                        <img src="images/business-card.png" alt="Создание именной визитки">
+                        <div class="project-content">
+                            <h3>Создание именной визитки</h3>
+                            <p>Яркий дизайн с флористическим паттерном</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Illustrator</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 5: Брендинг балета Щелкунчик -->
+                <article class="project-card glass" data-tags="illustrator,ps">
+                    <a href="project-nutcracker.html">
+                        <img src="images/nutcracker.png" alt="Брендинг балета Щелкунчик">
+                        <div class="project-content">
+                            <h3>Брендинг балета "Щелкунчик"</h3>
+                            <p>Визуальная айдентика для классического балета</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Illustrator</span>
+                                <span class="project-tag">Photoshop</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Project 6: Мобильное приложение Widish -->
+                <article class="project-card glass" data-tags="figma">
+                    <a href="project-widish.html">
+                        <img src="images/widish.png" alt="Мобильное приложение Widish">
+                        <div class="project-content">
+                            <h3>Мобильное приложение Widish</h3>
+                            <p>Платформа для выражения эмоций через контент</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Figma</span>
+                                <span class="project-tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass mt-20 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-muted-foreground">&copy; 2026 Телятникова Елизавета. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>

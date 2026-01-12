@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Телятникова Елизавета</title>
+    <link rel="stylesheet" href="styles/globals.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="logo text-2xl font-bold">telyatnikova</a>
+            <a href="index.html" class="btn-secondary">На главную</a>
+        </nav>
+    </header>
+
+    <!-- Register Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-md mx-auto glass p-12 rounded-3xl">
+                <h1 class="text-4xl font-bold mb-8 text-center">Регистрация</h1>
+                
+                <form id="registerForm" class="space-y-6">
+                    <div class="form-group">
+                        <label for="registerName" class="form-label">Имя *</label>
+                        <input type="text" id="registerName" name="name" class="form-input" required>
+                        <span class="error-message" id="registerNameError">Пожалуйста, введите имя</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerEmail" class="form-label">Email *</label>
+                        <input type="email" id="registerEmail" name="email" class="form-input" required>
+                        <span class="error-message" id="registerEmailError">Пожалуйста, введите корректный email</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword" class="form-label">Пароль *</label>
+                        <input type="password" id="registerPassword" name="password" class="form-input" required minlength="6">
+                        <span class="error-message" id="registerPasswordError">Пароль должен содержать минимум 6 символов</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPasswordConfirm" class="form-label">Подтвердите пароль *</label>
+                        <input type="password" id="registerPasswordConfirm" name="passwordConfirm" class="form-input" required>
+                        <span class="error-message" id="registerPasswordConfirmError">Пароли не совпадают</span>
+                    </div>
+
+                    <button type="submit" class="btn-primary w-full">Зарегистрироваться</button>
+                </form>
+
+                <div class="mt-6 text-center">
+                    <p class="text-muted-foreground">Уже есть аккаунт? <a href="login.html" class="text-accent hover:underline">Войти</a></p>
+                </div>
+
+                <div id="registerSuccess" class="mt-6 p-4 bg-accent/20 border border-accent rounded-2xl text-center hidden">
+                    <p class="font-semibold">Регистрация успешна!</p>
+                    <p class="text-sm mt-2">Перенаправление на страницу входа...</p>
+                </div>
+
+                <div id="registerError" class="mt-6 p-4 bg-accent/20 border border-accent rounded-2xl text-center hidden">
+                    <p class="text-sm">Пользователь с таким email уже существует</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
